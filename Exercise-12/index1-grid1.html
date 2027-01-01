@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *,
+        *::before,
+        *::after {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: gray;
+        }
+        .cantianer{
+            width: 800px;
+            height: 500px;
+            margin: 100px auto;
+            border: 1px solid black;
+            display: grid;
+            grid-template-columns: 100px 200px 100px 60px;
+            grid-template-rows: 100px 200px 100px;
+            justify-content: center;
+            align-content: center;
+            row-gap: 20px;
+            column-gap: 10px;
+            >div{
+                border: 2px solid orange;
+                background-color: olive;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cantianer">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+</body>
+
+</html>

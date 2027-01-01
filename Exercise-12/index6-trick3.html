@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *,
+        *::before,
+        *::after {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: gray;
+        }
+
+        .canteiner {
+            width: 100%;
+            height: 100vh;
+            padding: 50px;
+            gap: 30px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+
+            >figure {
+                transition: .4s;
+
+                &:hover {
+                    scale: 1.1;
+
+                    &::after {
+                        opacity: 0;
+                    }
+                }
+
+                position: relative;
+
+                /* border: 1px solid black; */
+                * {
+                    position: absolute;
+                    width: 100%;
+                    left: 0;
+                }
+
+                >img {
+                    height: 100%;
+                    object-fit: cover;
+                    left: 0;
+                }
+
+                >figcaption {
+                    height: 60px;
+                    background-color: white;
+                    display: flex;
+                    align-items: center;
+                    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+                    padding-left: 30px;
+                    bottom: 0;
+                }
+
+                &::after {
+                    content: '';
+                    display: flex;
+                    width: 100%;
+                    height: 100%;
+                    background-color: rgba(52, 52, 52, 0.347);
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    transition: 1s;
+                }
+
+                &:nth-of-type(1) {
+                    grid-area: 1 / 1 / span 1 / span 1;
+                }
+
+                &:nth-of-type(2) {
+                    grid-row: 1 / span 3;
+                    grid-column: 2 / span 1;
+                }
+
+                &:nth-of-type(3) {
+                    grid-row: 1 / span 2;
+                }
+
+                &:nth-of-type(4) {
+                    grid-row: 1 / span 3;
+                }
+
+                &:nth-of-type(5) {
+                    grid-row: 2 / span 2;
+                }
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="canteiner">
+        <figure>
+            <img src="img/images.jfif" alt="">
+            <figcaption>baby</figcaption>
+        </figure>
+        <figure>
+            <img src="img/images.jfif" alt="">
+            <figcaption>baby</figcaption>
+        </figure>
+        <figure>
+            <img src="img/images.jfif" alt="">
+            <figcaption>baby</figcaption>
+        </figure>
+        <figure>
+            <img src="img/images.jfif" alt="">
+            <figcaption>baby</figcaption>
+        </figure>
+        <figure>
+            <img src="img/images.jfif" alt="">
+            <figcaption>baby</figcaption>
+        </figure>
+        <figure>
+            <img src="img/images.jfif" alt="">
+            <figcaption>baby</figcaption>
+        </figure>
+
+    </div>
+</body>
+
+</html>
