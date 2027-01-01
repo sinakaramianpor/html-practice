@@ -1,2 +1,41 @@
-# html-practice
-My HTML practice projects and frontend learning journey.
+
+# تمرین‌های HTML و CSS
+
+مجموعه‌ای از تمرین‌های عملی من در مسیر یادگیری و توسعه مهارت‌های فرانت‌اند.
+
+## جلسات تمرینی
+
+### جلسه یازدهم — شبه‌عنصرهای CSS و افکت‌های Hover
+
+- آموزش و پیاده‌سازی Before و After
+- ایجاد افکت Hover روی تصاویر
+- طراحی لایه‌های پوششی متحرک (Overlay)
+
+### جلسه دوازدهم — CSS Grid
+
+- تعریف ستون‌ها و ردیف‌ها با Grid
+- بررسی min-content و max-content
+- طراحی صفحه شطرنج با CSS Grid
+- تعیین موقعیت عناصر با Grid Placement
+- ساخت گالری تصاویر
+- پیاده‌سازی چیدمان‌های پیشرفته با Grid Area
+
+## تکنولوژی‌های استفاده‌شده
+
+- HTML5
+- CSS3
+- CSS Grid
+- CSS Pseudo-elements
+- CSS Transitions
+
+## درباره توسعه‌دهنده
+
+**Sina Karamianpor**
+
+توسعه‌دهنده فرانت‌اند | متخصص WordPress و SEO
+
+[مشاهده پروفایل GitHub](https://github.com/sinakaramianpor)
+
+---
+
+این پروژه با هدف تمرین، یادگیری و تقویت مهارت‌های توسعه وب ایجاد شده است.
