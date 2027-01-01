@@ -42,7 +42,6 @@
        alt="Sina Karamianpor">
 </p>
 <p align="center">
-  <img src="assets/sina-profile.webp" width="180" alt="Sina Karamianpor">
 </p>
 
 <h3 align="center">Sina Karamianpor</h3>
