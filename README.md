@@ -36,7 +36,11 @@
 ---
 
 ## About Me
-
+<p align="center">
+  <img src="6f966b41-8eb6-4aed-9053-0c727a90b872.jfif"
+       width="180"
+       alt="Sina Karamianpor">
+</p>
 <p align="center">
   <img src="assets/sina-profile.webp" width="180" alt="Sina Karamianpor">
 </p>
