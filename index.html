@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <title>تمرین‌های HTML و CSS | Sina Karamianpor</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Tahoma, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.8;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 950px;
+      margin: auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 55px 20px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 20px;
+      margin-bottom: 35px;
+    }
+
+    header h1 {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      color: #cbd5e1;
+    }
+
+    .section-title {
+      font-size: 22px;
+      margin: 30px 0 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .card {
+      display: block;
+      padding: 20px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      color: #f8fafc;
+      text-decoration: none;
+      transition: 0.25s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #38bdf8;
+      background: #263449;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    footer {
+      text-align: center;
+      color: #94a3b8;
+      margin-top: 45px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 23px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header>
+      <h1>تمرین‌های HTML و CSS</h1>
+      <p>مجموعه تمرین‌های عملی من در مسیر یادگیری Front-End Development</p>
+    </header>
+
+    <h2 class="section-title">جلسه یازدهم | CSS Pseudo-elements و Hover</h2>
+
+    <section class="grid">
+      <a class="card" href="./Exercise-11/index1-before-after.html">
+        <h3>تمرین Before & After</h3>
+        <p>آشنایی با شبه‌عنصرهای CSS</p>
+      </a>
+
+      <a class="card" href="./Exercise-11/index2-trick.html">
+        <h3>تمرین Hover Effects</h3>
+        <p>ایجاد افکت تعاملی روی عناصر</p>
+      </a>
+
+      <a class="card" href="./Exercise-11/index3-trick2.html">
+        <h3>تمرین Overlay</h3>
+        <p>ساخت لایه پوششی و افکت‌های تصویری</p>
+      </a>
+    </section>
+
+    <h2 class="section-title">جلسه دوازدهم | CSS Grid</h2>
+
+    <section class="grid">
+      <a class="card" href="./Exercise-12/index1-grid1.html">
+        <h3>Grid Exercise 01</h3>
+        <p>مفاهیم پایه CSS Grid</p>
+      </a>
+
+      <a class="card" href="./Exercise-12/index2-grid2.html">
+        <h3>Grid Exercise 02</h3>
+        <p>تعریف ستون‌ها و ردیف‌ها</p>
+      </a>
+
+      <a class="card" href="./Exercise-12/index3-chess.html">
+        <h3>Chess Board</h3>
+        <p>طراحی صفحه شطرنج با CSS Grid</p>
+      </a>
+
+      <a class="card" href="./Exercise-12/index4-trick1.html">
+        <h3>Grid Trick 01</h3>
+        <p>تمرین چیدمان عناصر</p>
+      </a>
+
+      <a class="card" href="./Exercise-12/index5-trick2.html">
+        <h3>Grid Trick 02</h3>
+        <p>تمرین ساختار Grid</p>
+      </a>
+
+      <a class="card" href="./Exercise-12/index6-trick3.html">
+        <h3>Grid Trick 03</h3>
+        <p>تمرین پیشرفته چیدمان</p>
+      </a>
+
+      <a class="card" href="./Exercise-12/index7-grid3.html">
+        <h3>Grid Exercise 03</h3>
+        <p>تمرین تکمیلی CSS Grid</p>
+      </a>
+    </section>
+
+    <footer>
+      <p>Designed & Developed by Sina Karamianpor</p>
+      <p>HTML5 · CSS3 · CSS Grid</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
