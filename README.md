@@ -1,26 +1,31 @@
 
-# تمرین‌ های HTML و CSS
+# HTML & CSS Practice
 
-مجموعه‌ ای از تمرین‌ های عملی من در مسیر یادگیری و توسعه مهارت‌ های فرانت‌ اند.
+مجموعه‌ ای از تمرین‌ های عملی من در مسیر یادگیری Front-End Development.
 
-## جلسات تمرینی
+## مشاهده دموهای آنلاین
 
-### جلسه یازدهم — شبه‌ عنصر های CSS و افکت‌ های Hover
+### جلسه یازدهم — CSS Pseudo-elements & Hover
 
-- آموزش و پیاده‌ سازی Before و After
-- ایجاد افکت Hover روی تصاویر
-- طراحی لایه‌ های پوششی متحرک (Overlay)
+| تمرین | موضوع | دمو آنلاین |
+|---|---|---|
+| Exercise 01 | Before & After | [مشاهده دمو](https://sinakaramianpor.github.io/html-practice/Exercise-11/index1-before-after.html) |
+| Exercise 02 | Hover Effects | [مشاهده دمو](https://sinakaramianpor.github.io/html-practice/Exercise-11/index2-trick.html) |
+| Exercise 03 | Overlay Effects | [مشاهده دمو](https://sinakaramianpor.github.io/html-practice/Exercise-11/index3-trick2.html) |
 
 ### جلسه دوازدهم — CSS Grid
 
-- تعریف ستون‌ ها و ردیف‌ ها با Grid
-- بررسی min-content و max-content
-- طراحی صفحه شطرنج با CSS Grid
-- تعیین موقعیت عناصر با Grid Placement
-- ساخت گالری تصاویر
-- پیاده‌سازی چیدمان‌های پیشرفته با Grid Area
+| تمرین | موضوع | دمو آنلاین |
+|---|---|---|
+| Exercise 01 | Grid Basics | [مشاهده دمو](https://sinakaramianpor.github.io/html-practice/Exercise-12/index1-grid1.html) |
+| Exercise 02 | Grid Layout | [مشاهده دمو](https://sinakaramianpor.github.io/html-practice/Exercise-12/index2-grid2.html) |
+| Exercise 03 | Chess Board | [مشاهده دمو](https://sinakaramianpor.github.io/html-practice/Exercise-12/index3-chess.html) |
+| Exercise 04 | Grid Trick 01 | [مشاهده دمو](https://sinakaramianpor.github.io/html-practice/Exercise-12/index4-trick1.html) |
+| Exercise 05 | Grid Trick 02 | [مشاهده دمو](https://sinakaramianpor.github.io/html-practice/Exercise-12/index5-trick2.html) |
+| Exercise 06 | Grid Trick 03 | [مشاهده دمو](https://sinakaramianpor.github.io/html-practice/Exercise-12/index6-trick3.html) |
+| Exercise 07 | Advanced Grid | [مشاهده دمو](https://sinakaramianpor.github.io/html-practice/Exercise-12/index7-grid3.html) |
 
-## تکنولوژی‌ های استفاده‌ شده
+## Technologies
 
 - HTML5
 - CSS3
@@ -28,14 +33,30 @@
 - CSS Pseudo-elements
 - CSS Transitions
 
-## درباره توسعه‌ دهنده
+---
 
-**Sina Karamianpor**
+## About Me
 
-توسعه‌ دهنده فرانت‌ اند |  متخصص WordPress و SEO
+<p align="center">
+  <img src="assets/sina-profile.webp" width="180" alt="Sina Karamianpor">
+</p>
 
-[مشاهده پروفایل GitHub](https://github.com/sinakaramianpor)
+<h3 align="center">Sina Karamianpor</h3>
+
+<p align="center">
+  Front-End Developer | WordPress & SEO Specialist
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sina-karamianpor-a08077445/">LinkedIn Profile</a>
+  &nbsp; | &nbsp;
+  <a href="mailto:karamianpors@gmail.com">Email Me</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/sinakaramianpor">GitHub Profile</a>
+</p>
 
 ---
 
-این پروژه با هدف تمرین، یادگیری و تقویت مهارت‌های توسعه وب ایجاد شده است.
+<p align="center">
+  Designed and developed by <strong>Sina Karamianpor</strong>
+</p>
